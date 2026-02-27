@@ -1,2 +1,4 @@
 /venv311
 data/
+config.bat
+node_modules
